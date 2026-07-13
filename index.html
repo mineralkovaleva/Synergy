@@ -52,20 +52,25 @@
 </head>
 <body class="overflow-x-hidden selection:bg-cyan-500 selection:text-black">
 
-    <header class="fixed top-0 left-0 w-full z-50 bg-[#030303]/80 backdrop-blur-lg border-b border-zinc-900/80">
+        <header class="fixed top-0 left-0 w-full z-50 bg-[#030303]/80 backdrop-blur-lg border-b border-zinc-900/80">
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
             <div class="flex items-center space-x-3">
                 <span class="text-2xl font-black tracking-widest bg-gradient-to-r from-white to-zinc-600 bg-clip-text text-transparent">CRL</span>
                 <span class="text-[10px] tracking-widest text-cyan-400 font-mono border border-cyan-500/20 px-2.5 py-0.5 rounded bg-cyan-950/20">NETWORK</span>
             </div>
-            <nav class="hidden lg:flex space-x-8 text-xs uppercase tracking-widest font-semibold text-zinc-400">
+            
+            <nav class="hidden lg:flex items-center space-x-8 text-xs uppercase tracking-widest font-semibold text-zinc-400">
                 <a href="#philosophy" class="hover:text-white transition">Философия</a>
                 <a href="#matrix" class="hover:text-white transition">Матрица Модулей</a>
                 <a href="#franchise" class="hover:text-white transition">Франшиза SRE</a>
                 <a href="https://lab.crl.network" target="_blank" class="text-cyan-400 hover:text-cyan-300 transition">🧪 Лаборатория</a>
+                
+                <!-- Кнопка переключения языка -->
+                <a href="https://mineralkovaleva.github.io/Network-/" class="bg-cyan-950/30 border border-cyan-500/30 text-cyan-400 px-4 py-2 rounded-sm hover:bg-cyan-950/60 transition font-mono">
+                    EN
+                </a>
             </nav>
             
-            <!-- Реферальная панель с функцией копирования ссылки -->
             <div id="ref-badge" class="hidden items-center space-x-2">
                 <div class="text-[11px] font-mono text-zinc-400 border border-zinc-800 bg-zinc-900/30 px-3 py-1.5 rounded-full">
                     Топология: <span id="ref-id-val" class="text-cyan-400 font-bold">None</span>
@@ -76,6 +81,7 @@
             </div>
         </div>
     </header>
+
 
     <section id="philosophy" class="relative min-h-screen flex items-center justify-center pt-28 pb-16 px-6 overflow-hidden">
         <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(6,182,212,0.06)_0%,transparent_70%)]"></div>
